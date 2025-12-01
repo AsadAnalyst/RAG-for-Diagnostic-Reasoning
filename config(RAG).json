@@ -1,0 +1,9 @@
+{
+  "embedding_model": "pritamdeka/BioBERT-mnli-snli-scinli-scitail-mednli-stsb",
+  "llm_model": "google/flan-t5-base",
+  "chunk_size": 400,
+  "chunk_overlap": 30,
+  "retrieval_k": 5,
+  "num_docs": 511,
+  "num_chunks": 6076
+}
