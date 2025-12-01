@@ -14,7 +14,7 @@ A Retrieval-Augmented Generation (RAG) system for medical question answering, po
 
 ### Option 1: Run on HuggingFace Spaces (Recommended)
 
-1. Visit the [HuggingFace Space](https://huggingface.co/spaces/YOUR_USERNAME/medical-qa-rag)
+1. Visit the [HuggingFace Space](https://huggingface.co/spaces/AsadAnalyst/RAG-Diagnostic-Reasoning)
 2. Enter your medical question
 3. Get instant answers with source documents
 
@@ -22,8 +22,8 @@ A Retrieval-Augmented Generation (RAG) system for medical question answering, po
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/medical-qa-rag.git
-cd medical-qa-rag
+git clone https://github.com/AsadAnalyst/RAG-for-Diagnostic-Reasoning.git
+cd RAG-for-Diagnostic-Reasoning
 
 # Install dependencies
 pip install -r requirements.txt
@@ -132,7 +132,7 @@ If you use this system, please cite:
   title={Medical Q&A RAG System using MIMIC-IV and FLAN-T5},
   author={Your Name},
   year={2024},
-  howpublished={\url{https://github.com/YOUR_USERNAME/medical-qa-rag}}
+  howpublished={\url{https://github.com/AsadAnalyst/RAG-for-Diagnostic-Reasoning}}
 }
 ```
 
@@ -157,7 +157,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📧 Contact
 
-For questions or issues, please open an issue on GitHub or contact [your.email@example.com].
+For questions or issues, please open an issue on GitHub or contact.
 
 ---
 
